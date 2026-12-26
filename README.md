@@ -2,9 +2,10 @@
 
 这里记录我的 GitHub 学习起点，也作为公开项目索引。
 
-| 项目 | 适合从哪里看起 |
+[个人作品集](https://zhuchaoyi86-netizen.github.io/#/work) · [GitHub 主页](https://github.com/zhuchaoyi86-netizen)
+
+| 方向 | 项目 |
 | --- | --- |
-| [小红书食品种草研究](https://github.com/zhuchaoyi86-netizen/xiaohongshu-sentiment-study) | 从样本筛选到回归分析，比较描述统计和控制变量后的结果 |
-| [教师信息处理流程](https://github.com/zhuchaoyi86-netizen/ewa-faculty-crawler-workflow) | CSV 清洗、有效记录统计和 Excel 汇总 |
-| [中国近代文学图鉴](https://github.com/zhuchaoyi86-netizen/modern-chinese-literature) | 时间轴、作家检索与互动测验 |
-| [动漫资料站](https://github.com/zhuchaoyi86-netizen/acg-anime-guide) | 多条件检索和静态站点构建 |
+| 研究 | [食品笔记与互动](https://github.com/zhuchaoyi86-netizen/xiaohongshu-sentiment-study) · [网络扩散模拟](https://github.com/zhuchaoyi86-netizen/network-diffusion) · [文娱付费调研](https://zhuchaoyi86-netizen.github.io/#/work/market) |
+| 信息系统 | [一人食地图](https://github.com/zhuchaoyi86-netizen/solo-dining) · [乐小鲜经营看板](https://github.com/zhuchaoyi86-netizen/lexiaoxian) · [教师信息处理](https://github.com/zhuchaoyi86-netizen/ewa-faculty-crawler-workflow) |
+| 数字人文 | [世界电影地图](https://cineatlas-world.pages.dev/)（[源码](https://github.com/zhuchaoyi86-netizen/cineatlas)） · [近代文学图鉴](https://zhuchaoyi86-netizen.github.io/modern-chinese-literature/) · [动漫资料站](https://zhuchaoyi86-netizen.github.io/acg-anime-guide/) |
